@@ -48,14 +48,14 @@ footer .wrap{padding-top:16px;padding-bottom:32px}
 
 <main class="wrap">
 <h1>Linkmo Privacy Policy</h1>
-<p class="meta">Effective date: 2026-12-16</p>
+<p class="meta">Effective date: 2026-12-25</p>
 
 <p>IndieH2J (“we” or “us”) operates the Linkmo Android app and the Linkmo web app (<a href="https://indieh2j.github.io/app/">https://indieh2j.github.io/app/</a>), together the “Service”. This policy explains what personal information the Service processes, why and how we process it, and the rights you have. It is written to meet Korea’s Personal Information Protection Act (PIPA) and the EU and UK General Data Protection Regulation (GDPR and UK GDPR).</p>
 
 <div class="box">
 <p><strong>Summary</strong></p>
 <ul>
-<li>We process your account ID and your memos (links, titles, categories, tags and comments) to save them and sync them between your devices.</li>
+<li>We process your account ID, your memos (links, titles, categories, tags and comments) and the notes you write to save them and sync them between your devices.</li>
 <li>Your own device fetches the original Instagram or YouTube information. Our servers never connect to those services, and we do not store full captions, video descriptions or thumbnails.</li>
 <li>The Android app shows Google AdMob ads, and you can opt out of personalized ads. The web app has no ads and no usage analytics.</li>
 <li>You can delete your account and data at any time in the app settings.</li>
@@ -101,10 +101,10 @@ footer .wrap{padding-top:16px;padding-bottom:32px}
 <tbody>
 <tr><th scope="row">Account</th><td>Account ID (Firebase user ID), account creation time, time you confirmed you are 14 or older, sign-in records</td><td>On first launch, after you confirm you are 14 or older, the Android app creates an account you can use without signing in (an anonymous account). The web app asks for the confirmation after your first Google sign-in.</td><td>Required</td></tr>
 <tr><th scope="row">Google account information</th><td>Email address and name of your Google account</td><td>When you link a Google account in the Android app or sign in to the web app with Google</td><td>Optional in the Android app; needed to sign in to the web app</td></tr>
-<tr><th scope="row">Memos</th><td>Saved links (with tracking parameters removed), memo titles, categories, tags and your comments, the original author’s display name (Instagram @username or YouTube channel name), reminder times, favorite marks, categories you created or renamed</td><td>When you save a link or edit a memo</td><td>Required</td></tr>
+<tr><th scope="row">Memos and notes</th><td>Saved links (with tracking parameters removed), memo titles, categories, tags and your comments, the original author’s display name (Instagram @username or YouTube channel name), reminder times, favorite marks, notes you write (title, text, category, tags, reminder time and favorite mark), categories you created or renamed</td><td>When you save a link or write a note, or edit a memo or note</td><td>Required</td></tr>
 <tr><th scope="row">Purchases and benefits (Android)</th><td>Ad removal product purchased, order ID, hash of the purchase token, subscription expiry time, refund or cancellation status, ad-free status (end times earned through the subscription, the lifetime purchase or rewarded ads)</td><td>When you buy an ad removal product or watch a rewarded ad to the end</td><td>Optional</td></tr>
 <tr><th scope="row">Device and advertising information (Android)</th><td>Advertising ID, app set ID, Firebase installation ID, IP address (used by AdMob to estimate your approximate location)</td><td>Collected automatically by the Google SDKs in the app (AdMob and Firebase) while you use it</td><td>Needed to show ads; you can opt out of personalized ads (section 8)</td></tr>
-<tr><th scope="row">Crash logs and usage analytics (Android)</th><td>Crash logs (error type and code location) and diagnostics, app usage events</td><td>Collected automatically by Firebase Crashlytics and Google Analytics while you use the app. Crash logs are sent only from the published (release) app. Errors in the app's screen and processing code contain only the error type and code location (stack trace), not the error message; native crashes contain the crash information Crashlytics collects by default. Events and logs never include memo content such as links, titles or captions. Usage analytics is not used for advertising.</td><td>Collected automatically in the Android app; analytics in the EEA, UK and Switzerland depends on your consent</td></tr>
+<tr><th scope="row">Crash logs and usage analytics (Android)</th><td>Crash logs (error type and code location) and diagnostics, app usage events</td><td>Collected automatically by Firebase Crashlytics and Google Analytics while you use the app. Crash logs are sent only from the published (release) app. Errors in the app's screen and processing code contain only the error type and code location (stack trace), not the error message; native crashes contain the crash information Crashlytics collects by default. Events and logs never include memo or note content such as links, titles, text or captions. Usage analytics is not used for advertising.</td><td>Collected automatically in the Android app; analytics in the EEA, UK and Switzerland depends on your consent</td></tr>
 <tr><th scope="row">Inquiries</th><td>Email address, content of your inquiry or request</td><td>When you email us or exercise your rights</td><td>Optional</td></tr>
 </tbody>
 </table>
@@ -112,7 +112,7 @@ footer .wrap{padding-top:16px;padding-bottom:32px}
 <ul>
 <li>Tip purchases are not recorded on our servers. Google Play handles payment details such as card numbers; we never receive them.</li>
 <li>When you buy something, the app sends a hash of your account ID to Google Play, which Google uses to prevent fraudulent purchases.</li>
-<li>The following stays only on your device or in your browser and is not sent to us: links you shared but that are not organized yet (the Android share queue; once organized they are saved to your account as memos), your answer about being 16 or older (EEA, UK and Switzerland), the web “detect copied links” setting, reminders scheduled on this device (the memo title and reminder time shown in the notification, and the memo ID; Android), whether the app has asked for notification permission (Android), your recent searches in the memo list (up to 5, cleared when you log out or delete your account), and a copy of your memos that keeps your list available offline.</li>
+<li>The following stays only on your device or in your browser and is not sent to us: links you shared but that are not organized yet (the Android share queue; once organized they are saved to your account as memos), your answer about being 16 or older (EEA, UK and Switzerland), the web “detect copied links” setting, reminders scheduled on this device (the memo or note title and reminder time shown in the notification, and the memo or note ID; Android), whether the app has asked for notification permission (Android), your recent searches in the memo list (up to 5, cleared when you log out or delete your account), and a copy of your memos and notes that keeps your list available offline.</li>
 </ul>
 
 <h2 id="purposes">3. Purposes and legal bases</h2>
@@ -124,7 +124,7 @@ footer .wrap{padding-top:16px;padding-bottom:32px}
 </thead>
 <tbody>
 <tr><td>Creating and identifying your account, sign-in, syncing between devices</td><td>Account, Google account information</td><td>Contract (b)</td></tr>
-<tr><td>Saving, organizing, searching and editing memos; reminders</td><td>Memos</td><td>Contract (b)</td></tr>
+<tr><td>Saving and organizing memos; writing notes; searching and editing memos and notes; reminders</td><td>Memos and notes</td><td>Contract (b)</td></tr>
 <tr><td>Checking the minimum age (14 or older)</td><td>Time of the age confirmation</td><td>Legitimate interests (f): complying with the minimum age</td></tr>
 <tr><td>Providing ad-free benefits, verifying purchases, handling refunds and subscription status</td><td>Purchases and benefits</td><td>Contract (b). Keeping purchase records after account deletion: legitimate interests (f) in handling refunds and subscription notifications</td></tr>
 <tr><td>Showing ads (Android)</td><td>Device and advertising information</td><td>Consent (a) for personalized ads and for storing and using device information for ads. Legitimate interests (f) for other ad delivery and fraud prevention</td></tr>
@@ -141,15 +141,15 @@ footer .wrap{padding-top:16px;padding-bottom:32px}
 <h2 id="retention">4. Retention and deletion</h2>
 <h3>How long we keep information</h3>
 <ul>
-<li><strong>Account, memos, settings and ad-free status</strong>: until you delete your account.</li>
-<li><strong>Accounts used without signing in</strong> (anonymous accounts not linked to Google): the account and its memos are deleted after more than 12 months without use. When you merge an anonymous account into a Google account, the anonymous account is deleted as soon as its memos have been moved.</li>
+<li><strong>Account, memos, notes, settings and ad-free status</strong>: until you delete your account.</li>
+<li><strong>Accounts used without signing in</strong> (anonymous accounts not linked to Google): the account and its memos and notes are deleted after more than 12 months without use. When you merge an anonymous account into a Google account, the anonymous account is deleted as soon as its memos and notes have been moved.</li>
 <li><strong>What remains after account deletion</strong>: purchase records for ad removal products (order ID, hash of the purchase token, product, subscription expiry time, refund or cancellation status) are kept with the account ID removed. We need them to handle refunds and the subscription status notifications Google Play sends (renewals, cancellations, refunds), and we keep them only as long as that purpose requires.</li>
 <li><strong>Inquiry emails</strong>: kept as long as needed to handle the inquiry or request, then deleted.</li>
 <li><strong>Information processed by Google</strong> (crash logs, usage analytics, advertising information and so on): see the retention periods in the table in <a href="#transfer">section 5</a>.</li>
 </ul>
 <h3>How we delete information</h3>
 <ol>
-<li>When you confirm account deletion in the app, our server (Cloud Functions) deletes all memos, settings and ad-free status of the account, removes the account ID from purchase records and then deletes the sign-in account (Firebase Authentication).</li>
+<li>When you confirm account deletion in the app, our server (Cloud Functions) deletes all memos, notes, settings and ad-free status of the account, removes the account ID from purchase records and then deletes the sign-in account (Firebase Authentication).</li>
 <li>After the server deletion succeeds, the app also clears scheduled reminders, the share queue, device settings and the offline copy on that device.</li>
 <li>If you ask by email, we verify that the request is yours and delete the account the same way.</li>
 <li>Anonymous accounts are deleted automatically by a server job that regularly checks when each account was last used.</li>
@@ -165,7 +165,7 @@ footer .wrap{padding-top:16px;padding-bottom:32px}
 <tr><th scope="col">Service</th><th scope="col">Items transferred</th><th scope="col">Country (processing location)</th><th scope="col">When and how</th><th scope="col">Recipient and contact</th><th scope="col">Purpose and retention</th><th scope="col">How to refuse, and the effect</th></tr>
 </thead>
 <tbody>
-<tr><th scope="row">Cloud Firestore, Cloud Functions</th><td>Account ID, memos, category settings, time of the age confirmation, purchase records, ad-free status</td><td>Republic of Korea (Seoul)</td><td>Sent over the network when you save or sync memos, or when purchase verification, account merging or account deletion is requested</td><td>Google LLC. Contact: see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td><td>Storing and syncing data, verifying purchases, merging and deleting accounts. Until you delete your account (purchase records: see section 4)</td><td>This is the core of the Service, so it cannot be refused separately. You can delete your account instead.</td></tr>
+<tr><th scope="row">Cloud Firestore, Cloud Functions</th><td>Account ID, memos and notes, category settings, time of the age confirmation, purchase records, ad-free status</td><td>Republic of Korea (Seoul)</td><td>Sent over the network when you save or sync memos and notes, or when purchase verification, account merging or account deletion is requested</td><td>Google LLC. Contact: see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td><td>Storing and syncing data, verifying purchases, merging and deleting accounts. Until you delete your account (purchase records: see section 4)</td><td>This is the core of the Service, so it cannot be refused separately. You can delete your account instead.</td></tr>
 <tr><th scope="row">Firebase Authentication</th><td>Account ID, Google account email and name, sign-in records, IP address</td><td>United States</td><td>Sent over the network when you sign in or the app refreshes your sign-in</td><td>Google LLC. Contact: see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td><td>Sign-in and account management. Until you delete your account (IP addresses: a few weeks)</td><td>Without it you cannot use the Service. Deleting your account ends this processing.</td></tr>
 <tr><th scope="row">Firebase Crashlytics (Android)</th><td>Crash logs (error type and code location) and diagnostics, Firebase installation ID</td><td>Google’s global infrastructure (countries where Google has data centers)</td><td>Sent over the network when the app has an error</td><td>Google LLC. Contact: see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td><td>Finding the cause of errors. Kept for 90 days, then deletion begins</td><td>It cannot be turned off separately in the app. Uninstalling the app stops the collection.</td></tr>
 <tr><th scope="row">Firebase Remote Config</th><td>Firebase installation ID</td><td>Google’s global infrastructure</td><td>Sent over the network when the app starts and when settings change</td><td>Google LLC. Contact: see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td><td>Delivering feature settings (emergency stop for Instagram auto-organize, category keyword dictionary). Per Google’s retention policy</td><td>The app needs it to work, so it cannot be refused.</td></tr>
@@ -223,7 +223,7 @@ footer .wrap{padding-top:16px;padding-bottom:32px}
 
 <h2 id="devices">9. Automatic collection and how to refuse it</h2>
 <ul>
-<li><strong>Web app</strong>: we do not use cookies for advertising or analytics. Your sign-in state, an offline copy of your memos and settings such as “detect copied links” are kept in browser storage (IndexedDB and localStorage). Clearing this site’s data in your browser settings removes them; you will then need to sign in again, and changes that have not synced yet may be lost. In the Google sign-in window, Google may use its own cookies under the Google Privacy Policy.</li>
+<li><strong>Web app</strong>: we do not use cookies for advertising or analytics. Your sign-in state, an offline copy of your memos and notes, and settings such as “detect copied links” are kept in browser storage (IndexedDB and localStorage). Clearing this site’s data in your browser settings removes them; you will then need to sign in again, and changes that have not synced yet may be lost. In the Google sign-in window, Google may use its own cookies under the Google Privacy Policy.</li>
 <li><strong>Android app</strong>: instead of cookies, the Google SDKs in the app use device identifiers such as the advertising ID, app set ID and Firebase installation ID. You can opt out of personalized ads as described in <a href="#ads">section 8</a>. Crash log collection cannot be turned off separately in the app; usage analytics can be refused on the consent screen or under [Privacy options] in the app settings in the EEA, UK and Switzerland.</li>
 <li><strong>These information pages</strong>: no cookies and no scripts.</li>
 </ul>
@@ -231,15 +231,15 @@ footer .wrap{padding-top:16px;padding-bottom:32px}
 <h2 id="rights">10. Your rights and how to use them</h2>
 <p>You can ask to access, correct or delete your personal information, ask us to stop processing it, and withdraw consent. Users in the EEA and UK can also ask us to restrict processing, object to processing based on legitimate interests, and receive a copy of their data (data portability).</p>
 <ul>
-<li><strong>In the app</strong>: edit or delete memos, delete your account in the settings, and change ad and usage analytics consent under [Privacy options] (where available).</li>
-<li><strong>By email</strong>: send requests for access, a copy of your data or anything else to <a href="mailto:indieh2j@gmail.com">indieh2j@gmail.com</a>. To help us verify you, send it from the email address of the Google account linked to Linkmo. Accounts used without signing in (anonymous accounts) are not tied to an email address, so please delete memos or the account directly in the app.</li>
+<li><strong>In the app</strong>: edit or delete memos and notes, delete your account in the settings, and change ad and usage analytics consent under [Privacy options] (where available).</li>
+<li><strong>By email</strong>: send requests for access, a copy of your data or anything else to <a href="mailto:indieh2j@gmail.com">indieh2j@gmail.com</a>. To help us verify you, send it from the email address of the Google account linked to Linkmo. Accounts used without signing in (anonymous accounts) are not tied to an email address, so please delete memos and notes or the account directly in the app.</li>
 <li><strong>Deadlines</strong>: for users in Korea, we act within 10 days of receiving the request and tell you the reason if we extend the deadline or refuse. For users in the EEA and UK, we respond within one month.</li>
 <li>Users in the EEA and UK can complain to the data protection authority in their country (<a href="#remedy">section 13</a>).</li>
 </ul>
 
 <h2 id="age">11. Age requirement (14 and older)</h2>
 <ul>
-<li>You must be 14 or older to use the Service. The Android app asks on first launch and the web app asks after your first sign-in, and no memos are saved before you confirm.</li>
+<li>You must be 14 or older to use the Service. The Android app asks on first launch and the web app asks after your first sign-in, and no memos or notes are saved before you confirm.</li>
 <li>We do not accept personal information from children under 14. If you learn that a child under 14 has used the Service, tell us at <a href="mailto:indieh2j@gmail.com">indieh2j@gmail.com</a> and we will delete the account and its data.</li>
 <li>In the EEA, UK and Switzerland, an age of 16 applies to consent for personalized ads, so the app also asks once whether you are 16 or older and keeps the answer only on your device. If you are under 16, we do not use personalized ads, we apply age-restricted ad treatment, and we do not collect usage analytics.</li>
 </ul>
@@ -248,7 +248,7 @@ footer .wrap{padding-top:16px;padding-bottom:32px}
 <ul>
 <li>All communication between the apps and our servers is encrypted with HTTPS.</li>
 <li>Database security rules let only you access your own data. Purchase records and ad-free status can be written only by our server.</li>
-<li>We store only what we need: no full captions, descriptions or thumbnails from the original posts and no reasons for failed organizing; no links, titles or captions in usage analytics or logs; and tracking parameters are removed from links.</li>
+<li>We store only what we need: no full captions, descriptions or thumbnails from the original posts and no reasons for failed organizing; no links, titles, note text or captions in usage analytics or logs; and tracking parameters are removed from links.</li>
 <li>Purchase tokens are kept only as hashes, never in their original form.</li>
 <li>Access from the Android app is monitored with app integrity checks (Firebase App Check).</li>
 <li>Secrets used to run the Service, such as signing keys and service account keys, are kept separate from the source code.</li>
@@ -266,6 +266,7 @@ footer .wrap{padding-top:16px;padding-bottom:32px}
 
 <h2 id="changes">14. Changes to this policy</h2>
 <p>If we change this policy, we will post the new version on this page with a new effective date.</p>
+<p>What changed on 2026-12-25: we added how we process notes you write yourself without a link (title, body, category, tags, reminder time and favorite mark).</p>
 
 <h2 id="contact">15. Contact</h2>
 <p>Send privacy questions to <a href="mailto:indieh2j@gmail.com">indieh2j@gmail.com</a>.</p>
